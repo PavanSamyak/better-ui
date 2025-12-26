@@ -1,0 +1,190 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --color-bg: oklch(98.8% 0 260);
+  --color-bg-2: oklch(96.8% 0 260);
+  --color-bg-3: oklch(94.6% 0 260);
+  --color-bg-inverse: oklch(2% 0 260);
+
+  --color-bgg: oklch(97.6% 0 260);
+  --color-bgg-2: oklch(95.4% 0 260);
+  --color-bgg-3: oklch(92.8% 0 260);
+
+  --color-fi: oklch(72% 0.002 260 / 0.4);
+  --color-fi-2: oklch(68% 0.002 260 / 0.4);
+  --color-fi-3: oklch(60% 0.002 260 / 0.4);
+  --color-fi-4: oklch(52% 0.002 260 / 0.4);
+
+  --color-lb: oklch(21% 0 260);
+  --color-lb-2: oklch(38% 0 260);
+  --color-lb-3: oklch(55% 0 260);
+  --color-lb-4: oklch(70% 0 260);
+
+  --color-lb-inverse: oklch(96% 0 260);
+  --color-lb-inverse-2: oklch(82% 0 260);
+  --color-lb-inverse-3: oklch(66% 0 260);
+  --color-lb-inverse-4: oklch(50% 0 260);
+
+  --color-so: oklch(78% 0 260);
+  --color-vso: oklch(22% 0 260);
+  --color-sno: oklch(78% 0 260 / 0.36);
+  --color-vsno: oklch(22% 0 260 / 0.36);
+
+  --color-vfil: oklch(45% 0.002 260 / 0.22);
+  --color-vfil-2: oklch(45% 0.002 260 / 0.16);
+  --color-vfil-3: oklch(45% 0.002 260 / 0.12);
+  --color-vfil-4: oklch(45% 0.002 260 / 0.08);
+
+  --color-vfid: oklch(60% 0 260);
+  --color-vfid-2: oklch(54% 0 260);
+  --color-vfid-3: oklch(48% 0 260);
+  --color-vfid-4: oklch(42% 0 260);
+
+  --color-vlbl: oklch(24% 0 260);
+  --color-vlbl-2: oklch(38% 0 260);
+  --color-vlbl-3: oklch(50% 0 260);
+  --color-vlbl-4: oklch(62% 0 260);
+
+  --color-vlbd: oklch(94% 0 260);
+  --color-vlbd-2: oklch(82% 0 260);
+  --color-vlbd-3: oklch(68% 0 260);
+  --color-vlbd-4: oklch(54% 0 260);
+
+  --color-red: oklch(62% 0.22 27);
+  --color-orange: oklch(70% 0.2 52);
+  --color-yellow: oklch(82% 0.18 95);
+  --color-green: oklch(65% 0.2 145);
+  --color-mint: oklch(72% 0.14 170);
+  --color-teal: oklch(68% 0.15 190);
+  --color-cyan: oklch(70% 0.14 210);
+  --color-blue: oklch(60% 0.2 255);
+  --color-purple: oklch(56% 0.22 285);
+  --color-pink: oklch(66% 0.2 345);
+  --color-brown: oklch(54% 0.09 65);
+}
+
+.dark {
+  --color-bg: oklch(11% 0 260);
+  --color-bg-2: oklch(14% 0 260);
+  --color-bg-3: oklch(18% 0 260);
+  --color-bg-inverse: oklch(98% 0 260);
+
+  --color-bgg: oklch(15% 0 260);
+  --color-bgg-2: oklch(20% 0 260);
+  --color-bgg-3: oklch(25% 0 260);
+
+  --color-fi: oklch(28% 0 260 / 0.6);
+  --color-fi-2: oklch(34% 0 260 / 0.6);
+  --color-fi-3: oklch(40% 0 260 / 0.6);
+  --color-fi-4: oklch(46% 0 260 / 0.6);
+
+  --color-lb: oklch(96% 0 260);
+  --color-lb-2: oklch(82% 0 260);
+  --color-lb-3: oklch(66% 0 260);
+  --color-lb-4: oklch(50% 0 260);
+
+  --color-lb-inverse: oklch(21% 0 260);
+  --color-lb-inverse-2: oklch(38% 0 260);
+  --color-lb-inverse-3: oklch(55% 0 260);
+  --color-lb-inverse-4: oklch(70% 0 260);
+
+  --color-so: oklch(36% 0 260);
+  --color-vso: oklch(64% 0 260);
+  --color-sno: oklch(36% 0 260 / 0.4);
+  --color-vsno: oklch(64% 0 260 / 0.4);
+
+  --color-vfil: oklch(85% 0.002 260 / 0.22);
+  --color-vfil-2: oklch(85% 0.002 260 / 0.16);
+  --color-vfil-3: oklch(85% 0.002 260 / 0.12);
+  --color-vfil-4: oklch(85% 0.002 260 / 0.08);
+
+  --color-vfid: oklch(96% 0.002 260 / 0.26);
+  --color-vfid-2: oklch(96% 0.002 260 / 0.18);
+  --color-vfid-3: oklch(96% 0.002 260 / 0.12);
+  --color-vfid-4: oklch(96% 0.002 260 / 0.08);
+
+  --color-vlbl: oklch(86% 0 260);
+  --color-vlbl-2: oklch(72% 0 260);
+  --color-vlbl-3: oklch(58% 0 260);
+  --color-vlbl-4: oklch(44% 0 260);
+
+  --color-vlbd: oklch(2% 0 260);
+  --color-vlbd-2: oklch(24% 0 260);
+  --color-vlbd-3: oklch(30% 0 260);
+  --color-vlbd-4: oklch(45% 0 260);
+
+  --color-red: oklch(70% 0.22 27);
+  --color-orange: oklch(78% 0.2 52);
+  --color-yellow: oklch(88% 0.18 95);
+  --color-green: oklch(72% 0.2 145);
+  --color-mint: oklch(78% 0.14 170);
+  --color-teal: oklch(74% 0.15 190);
+  --color-cyan: oklch(76% 0.14 210);
+  --color-blue: oklch(72% 0.2 255);
+  --color-purple: oklch(70% 0.22 285);
+  --color-pink: oklch(74% 0.2 345);
+  --color-brown: oklch(64% 0.09 65);
+}
+
+@theme inline {
+  --color-background: var(--color-bg);
+  --color-background-inverse: var(--color-bg-inverse);
+  --color-background-2: var(--color-bg-2);
+  --color-background-3: var(--color-bg-3);
+
+  --color-grouped: var(--color-bgg);
+  --color-grouped-2: var(--color-bgg-2);
+  --color-grouped-3: var(--color-bgg-3);
+
+  --color-fill: var(--color-fi);
+  --color-fill-2: var(--color-fi-2);
+  --color-fill-3: var(--color-fi-3);
+  --color-fill-4: var(--color-fi-4);
+
+  --color-label: var(--color-lb);
+  --color-label-2: var(--color-lb-2);
+  --color-label-3: var(--color-lb-3);
+  --color-label-4: var(--color-lb-4);
+
+  --color-label-inverse: var(--color-lb-inverse);
+  --color-label-inverse-2: var(--color-lb-inverse-2);
+  --color-label-inverse-3: var(--color-lb-inverse-3);
+  --color-label-inverse-4: var(--color-lb-inverse-4);
+
+  --color-separator: var(--color-so);
+  --color-vibrant-separator: var(--color-vso);
+  --color-separator-nonopaque: var(--color-sno);
+  --color-vibrant-separator-nonopaque: var(--color-vsno);
+
+  --color-vibrant-fill: var(--color-vfil);
+  --color-vibrant-fill-2: var(--color-vfil-2);
+  --color-vibrant-fill-3: var(--color-vfil-3);
+  --color-vibrant-fill-4: var(--color-vfil-4);
+  --color-vibrant-fill-dark: var(--color-vfid);
+  --color-vibrant-fill-dark-2: var(--color-vfid-2);
+  --color-vibrant-fill-dark-3: var(--color-vfid-3);
+  --color-vibrant-fill-dark-4: var(--color-vfid-4);
+
+  --color-vibrant-label: var(--color-vlbl);
+  --color-vibrant-label-2: var(--color-vlbl-2);
+  --color-vibrant-label-3: var(--color-vlbl-3);
+  --color-vibrant-label-4: var(--color-vlbl-4);
+  --color-vibrant-label-inverse: var(--color-vlbd);
+  --color-vibrant-label-inverse-2: var(--color-vlbd-2);
+  --color-vibrant-label-inverse-3: var(--color-vlbd-3);
+  --color-vibrant-label-inverse-4: var(--color-vlbd-4);
+
+  --color-red: var(--color-red);
+  --color-orange: var(--color-orange);
+  --color-yellow: var(--color-yellow);
+  --color-green: var(--color-green);
+  --color-mint: var(--color-mint);
+  --color-teal: var(--color-teal);
+  --color-cyan: var(--color-cyan);
+  --color-blue: var(--color-blue);
+  --color-purple: var(--color-purple);
+  --color-pink: var(--color-pink);
+  --color-brown: var(--color-brown);
+}

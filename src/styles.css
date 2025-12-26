@@ -1,0 +1,12 @@
+@import "tailwindcss";
+@import "./styles/globals.css";
+@import "./styles/text.css";
+@import "./styles/color.css";
+
+:root {
+  --h: 100vh;
+}
+
+aside {
+  height: calc(var(--h) - 5rem);
+}
