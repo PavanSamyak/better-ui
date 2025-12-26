@@ -15,7 +15,7 @@ export default function Header() {
           id="logo"
           className="flex items-center border-l border-r border-separator h-full w-62 px-6 title"
         >
-          Better-UI
+          Better UI
         </div>
         <nav className="h-full flex">
           {links.map((link) => (
